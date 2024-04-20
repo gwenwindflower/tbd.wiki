@@ -1,4 +1,0 @@
-- Home
-- Example workflows
-    - Just generating with no profile
-    - Scaffolding with a profile
