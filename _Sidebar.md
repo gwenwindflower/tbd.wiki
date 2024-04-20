@@ -1,0 +1,4 @@
+- [[Home]]
+- [[Example workflows]]
+  - [[Just generating with no dbt profile]]
+  - [[Scaffolding a dbt project from an existing dbt profile]]
